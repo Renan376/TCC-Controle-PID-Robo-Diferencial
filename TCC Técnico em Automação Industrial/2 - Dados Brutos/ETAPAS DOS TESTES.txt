@@ -1,0 +1,10 @@
+[OK] Validação preliminar em bancada
+[OK] Validação dos comandos de movimentação e Bluetooth
+[PENDENTE] Validação isolada do MPU6050
+[PENDENTE] Validação da distância com trena
+[PENDENTE] Ensaios em malha aberta
+[PENDENTE] Sintonia proporcional (P)
+[PENDENTE] Sintonia proporcional-integral (PI)
+[PENDENTE] Sintonia proporcional-integral-derivativa (PID)
+[PENDENTE] Análise da orientação angular
+[PENDENTE] Comparação dos resultados

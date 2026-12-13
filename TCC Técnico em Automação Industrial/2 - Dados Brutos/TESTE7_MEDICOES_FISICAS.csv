@@ -1,0 +1,21 @@
+id_informado;movimento;distancia_cm;angulo_aproximado_graus;observacao
+F1;F;69;;tipo de distancia nao especificado
+F2;F;70;;tipo de distancia nao especificado
+F3;F;70;;tipo de distancia nao especificado
+F4;F;72;;tipo de distancia nao especificado
+F5;F;74;;tipo de distancia nao especificado
+T1;T;60;;tipo de distancia nao especificado
+T2;T;69;;tipo de distancia nao especificado
+T3;T;62;;tipo de distancia nao especificado
+T4;T;60;;tipo de distancia nao especificado
+T5;T;60;;tipo de distancia nao especificado
+D1;D;;280;"aproximadamente; 6 ensaios no log, correspondencia a confirmar"
+D2;D;;280;"aproximadamente; 6 ensaios no log, correspondencia a confirmar"
+D3;D;;280;"aproximadamente; 6 ensaios no log, correspondencia a confirmar"
+D4;D;;280;"aproximadamente; 6 ensaios no log, correspondencia a confirmar"
+D5;D;;280;"aproximadamente; 6 ensaios no log, correspondencia a confirmar"
+E1;E;;270;"quase 270; rotulo E1 repetido no relato, ordem presumida"
+E2;E;;270;"quase 270; rotulo E1 repetido no relato, ordem presumida"
+E3;E;;270;"quase 270; rotulo E1 repetido no relato, ordem presumida"
+E4;E;;270;"quase 270; rotulo E1 repetido no relato, ordem presumida"
+E5;E;;270;"quase 270; rotulo E1 repetido no relato, ordem presumida"
